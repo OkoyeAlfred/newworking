@@ -1,0 +1,17 @@
+{
+  "name": "mike",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ass.js",
+    "dev": "nodemon ass.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "uuid": "^11.1.0"
+  }
+}
